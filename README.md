@@ -38,44 +38,60 @@ Ultra modern ve kullanıcı dostu Mercury Tools Dashboard. QA ekibi için özel 
 - **Pulse Animation**: Logo animasyonu
 - **Custom Scrollbar**: Özel tasarlanmış kaydırma çubuğu
 
-## 🚀 Kurulum ve Çalıştırma
+## 🚀 Kurulum ve Çalıştırma (Port 80 ve Ağ Erişimi)
+
+Bu proje statik bir dashboard olup, kolayca tüm ağdan erişilebilir şekilde ayağa kaldırılabilir.
 
 ### Gereksinimler
-- Node.js (opsiyonel, sadece live-server için)
-- Modern web tarayıcısı
+- [Node.js](https://nodejs.org/) (v12+ önerilir)
+- npm
 
-### Hızlı Başlangıç
+### 1. http-server Kurulumu
+Öncelikle, projenin kök dizininde aşağıdaki komut ile http-server paketini global olarak kurun:
 
-1. **Projeyi klonlayın veya indirin**
-   ```bash
-   cd Desktop
-   git clone [repository-url] mercury-tools-dashboard
-   cd mercury-tools-dashboard
-   ```
+```sh
+npm install -g http-server
+```
 
-2. **Bağımlılıkları yükleyin (opsiyonel)**
-   ```bash
-   npm install
-   ```
+### 2. Projeyi 80 Portunda ve Tüm Ağdan Erişilebilir Şekilde Başlatma
+Aşağıdaki komut ile projeyi başlatın:
 
-3. **Projeyi çalıştırın**
+```sh
+sudo http-server -p 80 -a 0.0.0.0
+```
+- `sudo` kullanımı 80 portu için gereklidir.
+- `-a 0.0.0.0` ile tüm IP adreslerinden erişim açılır.
 
-   **Seçenek 1: Live Server ile (önerilen)**
-   ```bash
-   npm start
-   # veya
-   npx live-server --port=8080 --open=/
-   ```
+### 3. Ağdaki Diğer Cihazlardan Erişim
+Aynı ağdaki diğer cihazlar, bu bilgisayarın IP adresi ile dashboarda erişebilir:
 
-   **Seçenek 2: Doğrudan tarayıcıda açın**
-   ```bash
-   # index.html dosyasını tarayıcıda açın
-   open index.html
-   ```
+```
+http://<senin-ip-adresin>/
+```
+Örneğin: `http://192.168.1.10/`
 
-4. **Tarayıcıda açın**
-   - http://localhost:8080 (live-server ile)
-   - veya doğrudan index.html dosyasını açın
+IP adresini öğrenmek için terminalde şunu yazabilirsin:
+
+```sh
+ifconfig | grep inet
+```
+veya
+```sh
+ipconfig getifaddr en0
+```
+
+### 4. Sunucuyu Durdurmak
+Sunucuyu durdurmak için terminalde `CTRL+C` tuşlarına basabilirsin.
+
+---
+
+## Proje Hakkında
+- Modern, responsive ve dark/light temalı bir dashboard arayüzü sunar.
+- Tüm statik dosyalar (index.html, styles.css, script.js) kök dizindedir.
+
+---
+
+Herhangi bir sorun yaşarsan veya katkıda bulunmak istersen, lütfen iletişime geç!
 
 ## ⌨️ Klavye Kısayolları
 
