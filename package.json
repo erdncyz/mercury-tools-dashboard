@@ -1,0 +1,16 @@
+{
+  "name": "mercury-tools-dashboard",
+  "version": "1.0.0",
+  "description": "Ultra modern Mercury Tools Dashboard",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080 --open=/",
+    "dev": "live-server --port=8080 --open=/"
+  },
+  "keywords": ["dashboard", "mercury", "tools", "automation"],
+  "author": "Mercury Team",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+} 

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercury Tools Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">☿</span>
+                <h1>Mercury Tools Dashboard</h1>
+            </div>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="dashboard-grid">
+                <!-- Automation Tools -->
+                <div class="card automation-card">
+                    <div class="card-header">
+                        <i class="fas fa-robot"></i>
+                        <h2>Automation Tools</h2>
+                    </div>
+                    <div class="card-content">
+                        <button class="tool-button primary" onclick="openUrl('http://172.28.34.27:4723/device-farm/#/')">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Regresyon Automation Devices</span>
+                        </button>
+                        <button class="tool-button primary" onclick="openUrl('http://172.28.34.24:4723/device-farm/#/')">
+                            <i class="fas fa-cogs"></i>
+                            <span>Production Automation Devices</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Device Management -->
+                <div class="card device-card">
+                    <div class="card-header">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h2>Device Management</h2>
+                    </div>
+                    <div class="card-content">
+                        <button class="tool-button secondary" onclick="openUrl('http://172.28.34.20/auth/mock/')">
+                            <i class="fas fa-tablet-alt"></i>
+                            <span>Manuel Devices</span>
+                        </button>
+                        <button class="tool-button secondary" onclick="openUrl('http://mercurydevicemanagement.digiturk.net/auth/login')">
+                            <i class="fas fa-server"></i>
+                            <span>QA Device Management</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Monitoring & Analytics -->
+                <div class="card monitoring-card">
+                    <div class="card-header">
+                        <i class="fas fa-chart-line"></i>
+                        <h2>Monitoring & Analytics</h2>
+                    </div>
+                    <div class="card-content">
+                        <button class="tool-button accent" onclick="openUrl('http://172.28.34.37:3001/dashboard/')">
+                            <i class="fas fa-eye"></i>
+                            <span>Uptime Kuma Monitoring</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Documentation & Project Management -->
+                <div class="card docs-card">
+                    <div class="card-header">
+                        <i class="fas fa-book"></i>
+                        <h2>Documentation & PM</h2>
+                    </div>
+                    <div class="card-content">
+                        <button class="tool-button info" onclick="openUrl('https://confluence.digiturk.com.tr/display/QT/QA+Home')">
+                            <i class="fab fa-confluence"></i>
+                            <span>QA Confluence</span>
+                        </button>
+                        <button class="tool-button info" onclick="openUrl('https://jira.digiturk.com.tr/secure/RapidBoard.jspa?rapidView=4630#')">
+                            <i class="fab fa-jira"></i>
+                            <span>QA Jira Test Board</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Test Account Manager -->
+                <div class="card test-account-card">
+                    <div class="card-header">
+                        <i class="fas fa-user-shield"></i>
+                        <h2>Test Account Manager</h2>
+                    </div>
+                    <div class="card-content">
+                        <button class="tool-button accent" onclick="openUrl('https://mercury-test-account.digiturk.com.tr/')">
+                            <i class="fas fa-user-cog"></i>
+                            <span>Test Account Manager</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
