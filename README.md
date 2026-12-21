@@ -15,19 +15,19 @@ Ultra modern ve kullanıcı dostu Mercury Tools Dashboard. QA ekibi için özel 
 ## 🛠️ Dahil Edilen Araçlar
 
 ### Automation Tools
-- **Regresyon Automation**: http://172.28.34.27:4723/device-farm/#/
-- **Production Automation**: http://172.28.34.24:4723/device-farm/#/
+- **Regresyon Automation**: https://farm-regression.example.com/device-farm/#/
+- **Production Automation**: https://farm-production.example.com/device-farm/#/
 
 ### Device Management
-- **Manuel Devices**: http://172.28.34.20/auth/mock/
-- **QA Device Management**: http://mercurydevicemanagement.digiturk.net/auth/login
+- **Manuel Devices**: https://stf-devices.example.com/auth/mock/
+- **QA Device Management**: https://device-management.example.com/auth/login
 
 ### Monitoring & Analytics
-- **QA Monitoring**: http://172.28.34.37:3001/dashboard/
+- **QA Monitoring**: https://monitoring.example.com/dashboard/
 
 ### Documentation & Project Management
-- **QA Confluence**: https://confluence.digiturk.com.tr/display/QT/QA+Home
-- **QA Jira Test Board**: https://jira.digiturk.com.tr/secure/RapidBoard.jspa?rapidView=4630#
+- **QA Confluence**: https://confluence.example.com/display/QA/Home
+- **QA Jira Test Board**: https://jira.example.com/secure/RapidBoard.jspa
 
 ## 🎨 Tasarım Özellikleri
 
